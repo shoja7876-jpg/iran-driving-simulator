@@ -1,0 +1,6 @@
+{
+  "name": "Iran Driving Simulator",
+  "description": "شبیه‌ساز رانندگی سه‌بعدی در محیط الهام‌گرفته از ایران با فیزیک خودرو، گیربکس دستی و اتوماتیک، آینه‌های زنده، ترافیک محدود و کنترل لمسی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

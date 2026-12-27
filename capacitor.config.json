@@ -1,0 +1,13 @@
+{
+  "appId": "ir.irandriving.simulator",
+  "appName": "Iran Driving Simulator",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0e1b20"
+  }
+}
